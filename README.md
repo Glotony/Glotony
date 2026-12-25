@@ -17,7 +17,7 @@
 
 ## 🛠️ Tech & Languages
 
-<div align="center">
+<div align="center.">
 
 <img src="https://skillicons.dev/icons?i=py,java,js,html,css,react,express,nodejs,git,github&theme=dark&perline=10" alt="tech icons" />
 
