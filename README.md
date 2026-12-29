@@ -65,6 +65,14 @@
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
+1. 🗣 Commented on [#4](https://github.com/Glotony/SCANNERS/pull/4#issuecomment-8052461526) in [Glotony/SCANNERS](https://github.com/Glotony/SCANNERS)
+2. 🎉 Merged PR [#4](https://github.com/Glotony/SCANNERS/pull/4) in [Glotony/SCANNERS](https://github.com/Glotony/SCANNERS)
+3. 💪 Opened PR [#4](https://github.com/Glotony/SCANNERS/pull/4) in [Glotony/SCANNERS](https://github.com/Glotony/SCANNERS)
+4. 🎉 Merged PR [#3](https://github.com/Glotony/SCANNERS/pull/3) in [Glotony/SCANNERS](https://github.com/Glotony/SCANNERS)
+5. 💪 Opened PR [#3](https://github.com/Glotony/SCANNERS/pull/3) in [Glotony/SCANNERS](https://github.com/Glotony/SCANNERS)
+6. 🎉 Merged PR [#2](https://github.com/Glotony/SCANNERS/pull/2) in [Glotony/SCANNERS](https://github.com/Glotony/SCANNERS)
+7. 💪 Opened PR [#2](https://github.com/Glotony/SCANNERS/pull/2) in [Glotony/SCANNERS](https://github.com/Glotony/SCANNERS)
+8. 🎉 Merged PR [#1](https://github.com/Glotony/SCANNERS/pull/1) in [Glotony/SCANNERS](https://github.com/Glotony/SCANNERS)
 <!--END_SECTION:activity-->
 
 ## 🔗 Connect With Me
